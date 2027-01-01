@@ -1,0 +1,15 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+[Pp]ackages/
+node_modules/
+package-lock.json
+*.csproj.user
+csx/
+rcf/
+ecf/
+report.*.json
+*.dbmdl
+*.jfm
+.vscode/
+appsettings.local.json

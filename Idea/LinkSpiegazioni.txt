@@ -1,0 +1,12 @@
+Sorgente Explicit Architecture:
+01 - https://herbertograca.com/2017/09/07/domain-driven-design/
+02 - https://herbertograca.com/2017/09/14/ports-adapters-architecture/
+03 - https://herbertograca.com/2017/09/14/ports-adapters-architecture/
+04 - https://herbertograca.com/2017/09/21/onion-architecture/
+05 - https://herbertograca.com/2017/09/28/clean-architecture-standing-on-the-shoulders-of-giants/
+06 - https://herbertograca.com/2017/10/05/event-driven-architecture/
+07 - https://herbertograca.com/2017/10/19/from-cqs-to-cqrs/
+08 - https://herbertograca.com/2017/11/09/service-oriented-architecture-soa/
+09 - https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/
+10 - https://herbertograca.com/2018/07/07/more-than-concentric-layers/
+11 - https://herbertograca.com/2019/06/05/reflecting-architecture-and-domain-in-code/

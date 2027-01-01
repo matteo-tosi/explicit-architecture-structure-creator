@@ -1,0 +1,12 @@
+.vs/
+.vscode/
+.idea/
+[Bb]in/
+[Oo]bj/
+[Pp]ackages/
+TestResults/
+*.csproj.user
+*.user
+appsettings.local.json
+appsettings.*.local.json
+.claude/settings.local.json
